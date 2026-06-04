@@ -159,15 +159,6 @@ https://你的GitHub用户名.github.io/simple-calculator/
 
 把这个链接复制到 README 的“在线演示”位置即可。
 
-## 如何证明满足要求
-
-- 公开代码仓库：GitHub 仓库设置为 `Public`
-- 可运行项目：README 写了 `npm start` 和 GitHub Pages 链接
-- 持续 commit：至少 3 次有意义的提交
-- README 完整：包含功能、运行方式、测试方式、部署方式
-- 部署链接：GitHub Pages 生成的在线演示地址
-- 提交记录归属本人：Git commit 邮箱必须是你 GitHub 已验证邮箱
-- 开源贡献：项目包含 MIT License 和 CONTRIBUTING.md，可以作为公开开源练习项目
 
 ## 后续可扩展功能
 
