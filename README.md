@@ -4,10 +4,10 @@
 
 ## 在线演示
 
-部署后把你的 GitHub Pages 链接放在这里：
+部署链接：
 
 ```text
-https://你的GitHub用户名.github.io/simple-calculator/
+https://cross2026.github.io/simple-calculator/
 ```
 
 ## 功能
