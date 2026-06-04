@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>简易计算器</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app-shell" aria-label="简易计算器应用">
+      <section class="calculator" aria-label="计算器">
+        <div class="screen" aria-live="polite">
+          <p class="expression" data-expression>&nbsp;</p>
+          <output class="display" data-display>0</output>
+        </div>
+
+        <div class="keypad" aria-label="计算器按键">
+          <button class="key key-muted" type="button" data-action="clear" aria-label="清空">AC</button>
+          <button class="key key-muted" type="button" data-action="toggle-sign" aria-label="正负号">±</button>
+          <button class="key key-muted" type="button" data-action="percent" aria-label="百分号">%</button>
+          <button class="key key-operator" type="button" data-operator="/" aria-label="除以">÷</button>
+
+          <button class="key" type="button" data-digit="7">7</button>
+          <button class="key" type="button" data-digit="8">8</button>
+          <button class="key" type="button" data-digit="9">9</button>
+          <button class="key key-operator" type="button" data-operator="*" aria-label="乘以">×</button>
+
+          <button class="key" type="button" data-digit="4">4</button>
+          <button class="key" type="button" data-digit="5">5</button>
+          <button class="key" type="button" data-digit="6">6</button>
+          <button class="key key-operator" type="button" data-operator="-" aria-label="减去">−</button>
+
+          <button class="key" type="button" data-digit="1">1</button>
+          <button class="key" type="button" data-digit="2">2</button>
+          <button class="key" type="button" data-digit="3">3</button>
+          <button class="key key-operator" type="button" data-operator="+" aria-label="加上">+</button>
+
+          <button class="key key-muted" type="button" data-action="delete" aria-label="退格">⌫</button>
+          <button class="key" type="button" data-digit="0">0</button>
+          <button class="key" type="button" data-action="decimal" aria-label="小数点">.</button>
+          <button class="key key-equals" type="button" data-action="equals" aria-label="等于">=</button>
+        </div>
+      </section>
+
+      <aside class="history-panel" aria-label="计算历史">
+        <div class="history-heading">
+          <h1>简易计算器</h1>
+          <p>支持四则运算、小数、百分号、正负号、退格和键盘输入。</p>
+        </div>
+        <div>
+          <h2>最近计算</h2>
+          <ol class="history-list" data-history>
+            <li class="empty-history">暂无记录</li>
+          </ol>
+        </div>
+      </aside>
+    </main>
+
+    <script type="module" src="./src/app.js"></script>
+  </body>
+</html>

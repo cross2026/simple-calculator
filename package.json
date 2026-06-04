@@ -1,0 +1,18 @@
+{
+  "name": "simple-calculator",
+  "version": "1.0.0",
+  "description": "一个适合编程新手练习和部署到 GitHub Pages 的简易计算器。",
+  "type": "module",
+  "scripts": {
+    "start": "node scripts/serve.js",
+    "test": "node tests/calculator.test.js"
+  },
+  "keywords": [
+    "calculator",
+    "javascript",
+    "github-pages",
+    "beginner-project"
+  ],
+  "author": "请填写你的 GitHub 用户名",
+  "license": "MIT"
+}
